@@ -2,7 +2,14 @@
   "name": "skills-cross-platform",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "bin": {
+    "skill-manager": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "bundled_skills"
+  ],
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
